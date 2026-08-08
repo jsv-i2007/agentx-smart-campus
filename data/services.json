@@ -1,0 +1,32 @@
+{
+  "hostel": {
+    "blocks": ["Block A (Boys)", "Block B (Boys)", "Block C (Girls)"],
+    "warden_contact": "warden@vasavi.edu",
+    "curfew": "9:30 PM",
+    "mess_timings": {"breakfast": "7:30-9:00 AM", "lunch": "12:30-2:00 PM", "dinner": "7:30-9:00 PM"}
+  },
+  "library": {
+    "timings": "8:00 AM - 8:00 PM (Mon-Sat)",
+    "book_limit": 4,
+    "loan_period_days": 14,
+    "late_fee_per_day": 2
+  },
+  "scholarships": [
+    {"name": "Merit Scholarship", "eligibility_cgpa": 8.5, "amount": "₹20,000/year"},
+    {"name": "Need-based Scholarship", "eligibility": "Family income < ₹3,00,000/year", "amount": "₹15,000/year"},
+    {"name": "Sports Scholarship", "eligibility": "State/National level sports participation", "amount": "₹10,000/year"}
+  ],
+  "transport": {
+    "routes": [
+      {"route": "Route 1", "areas": "Ameerpet - Kukatpally", "timing": "7:45 AM / 5:15 PM"},
+      {"route": "Route 2", "areas": "Dilsukhnagar - Uppal", "timing": "7:30 AM / 5:15 PM"},
+      {"route": "Route 3", "areas": "Miyapur - Madhapur", "timing": "7:40 AM / 5:15 PM"}
+    ]
+  },
+  "clubs": [
+    {"name": "AI/ML Club", "tags": ["Machine Learning", "AI"], "meet_day": "Thursday"},
+    {"name": "Robotics Club", "tags": ["Robotics", "Embedded Systems", "IoT"], "meet_day": "Tuesday"},
+    {"name": "Cybersecurity Club", "tags": ["Security", "Cybersecurity"], "meet_day": "Friday"},
+    {"name": "Web Dev Club", "tags": ["Web Development"], "meet_day": "Wednesday"}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "CSE": {
+    "3": {
+      "Monday": [
+        {"time": "09:00-10:00", "course": "Machine Learning", "code": "CS301", "room": "LH-1"},
+        {"time": "10:00-11:00", "course": "Computer Networks", "code": "CS302", "room": "LH-2"},
+        {"time": "11:15-12:15", "course": "Operating Systems", "code": "CS303", "room": "LH-1"}
+      ],
+      "Tuesday": [
+        {"time": "09:00-10:00", "course": "Machine Learning Lab", "code": "CS301L", "room": "LAB-3"},
+        {"time": "11:15-12:15", "course": "Elective - Cloud Computing", "code": "CS351", "room": "LH-4"}
+      ],
+      "Wednesday": [
+        {"time": "09:00-10:00", "course": "Computer Networks", "code": "CS302", "room": "LH-2"},
+        {"time": "10:00-11:00", "course": "Operating Systems", "code": "CS303", "room": "LH-1"}
+      ],
+      "Thursday": [
+        {"time": "09:00-10:00", "course": "Machine Learning", "code": "CS301", "room": "LH-1"},
+        {"time": "10:00-11:00", "course": "Software Engineering", "code": "CS304", "room": "LH-2"}
+      ],
+      "Friday": [
+        {"time": "09:00-10:00", "course": "Software Engineering", "code": "CS304", "room": "LH-2"},
+        {"time": "10:00-11:00", "course": "Operating Systems Lab", "code": "CS303L", "room": "LAB-1"}
+      ]
+    }
+  },
+  "ECE": {
+    "2": {
+      "Monday": [
+        {"time": "09:00-10:00", "course": "Digital Electronics", "code": "EC201", "room": "LH-5"},
+        {"time": "10:00-11:00", "course": "Signals & Systems", "code": "EC202", "room": "LH-6"}
+      ],
+      "Tuesday": [
+        {"time": "09:00-10:00", "course": "Embedded Systems", "code": "EC203", "room": "LH-5"}
+      ]
+    }
+  },
+  "electives_catalog": [
+    {"code": "CS351", "name": "Cloud Computing", "tags": ["Cloud", "DevOps"]},
+    {"code": "CS352", "name": "Deep Learning", "tags": ["Machine Learning", "AI"]},
+    {"code": "CS353", "name": "Blockchain Fundamentals", "tags": ["Blockchain", "Security"]},
+    {"code": "CS354", "name": "IoT Systems", "tags": ["IoT", "Embedded Systems"]}
+  ]
+}

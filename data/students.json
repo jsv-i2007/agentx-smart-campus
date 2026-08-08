@@ -1,0 +1,29 @@
+{
+  "S101": {
+    "student_id": "S101",
+    "name": "Ananya Rao",
+    "department": "CSE",
+    "year": 3,
+    "cgpa": 8.7,
+    "email": "ananya.rao@vasavi.edu",
+    "interests": ["Machine Learning", "Web Development"]
+  },
+  "S102": {
+    "student_id": "S102",
+    "name": "Rohit Verma",
+    "department": "CSE",
+    "year": 3,
+    "cgpa": 7.9,
+    "email": "rohit.verma@vasavi.edu",
+    "interests": ["Cybersecurity", "IoT"]
+  },
+  "S103": {
+    "student_id": "S103",
+    "name": "Sneha Iyer",
+    "department": "ECE",
+    "year": 2,
+    "cgpa": 9.1,
+    "email": "sneha.iyer@vasavi.edu",
+    "interests": ["Embedded Systems", "Robotics"]
+  }
+}

@@ -1,0 +1,21 @@
+LIBRARY RULES - VASAVI COLLEGE OF ENGINEERING
+
+1. Timings
+The central library is open from 8:00 AM to 8:00 PM, Monday through Saturday. It remains
+closed on Sundays and public holidays.
+
+2. Book Borrowing
+Each student may borrow up to 4 books at a time for a loan period of 14 days. Books can be
+renewed once if not reserved by another student.
+
+3. Late Fees
+A late fee of ₹2 per day per book is charged for overdue returns. Fees must be cleared before
+borrowing further books or receiving semester results.
+
+4. Reference Section
+Reference books, journals, and past question papers are available for in-library reading only
+and cannot be borrowed.
+
+5. Digital Access
+Students have access to the digital library portal (e-books, IEEE/ACM digital libraries) using
+their college credentials, available both on and off campus.

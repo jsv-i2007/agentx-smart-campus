@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+sentence-transformers
+faiss-cpu
+numpy
+groq
